@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83936911793",
+    "project_id": "bookstore-436c9",
+    "storage_bucket": "bookstore-436c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83936911793:android:7a886cf22fb5d51987dd90",
+        "android_client_info": {
+          "package_name": "com.readymon.bookstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9tb3U2Xko5uBo1YgtZIZ2gVcRmBXZ90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
